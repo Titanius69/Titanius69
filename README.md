@@ -6,7 +6,7 @@
 
 ## 🚀 Introduction
 
-I’m a 14-year-old developer specializing in **Java**, **C++**, **C#**, and **DirectX11**. Currently contributing to the FrostVerse community project, I explore open-source solutions to enhance security and performance in Minecraft plugins, cryptography libraries, and graphics applications.
+I’m a 14-year-old developer specializing in **Java**, **C++**, **C#**, and **DirectX11**. I explore open-source solutions to enhance security and performance in Minecraft plugins, cryptography libraries, and graphics applications.
 
 * 🔭 **Currently working on**: Developer at FrostVerse
 * 🌱 **Learning**: Advanced quantum cryptography, browser engines, graphics rendering pipelines
@@ -14,6 +14,7 @@ I’m a 14-year-old developer specializing in **Java**, **C++**, **C#**, and **D
 * 📫 **Get in touch**:
 
   * Open an Issue on GitHub or email me at [titanius106@gmail.com](mailto:titanius106@gmail.com)
+  * Discord: \_ezmaster\_
 * 😄 **Tools I love**: IntelliJ IDEA, Visual Studio, Git
 * 🛠️ **Also familiar with**: Vulkan (basic level)
 * 🎮 **Main focus**: Minecraft plugins and fun experimental projects
