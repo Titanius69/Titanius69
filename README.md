@@ -6,7 +6,7 @@
 
 ## 🚀 Introduction
 
-I’m a 14-year-old developer specializing in **Java**, **C++**, **C#**, and **DirectX11**. I explore open-source solutions to enhance security and performance in Minecraft plugins, cryptography libraries, and graphics applications.
+I’m a 15-year-old developer specializing in **Java**, **C++**, **C#**, and **DirectX11**. I explore open-source solutions to enhance security and performance in Minecraft plugins, cryptography libraries, and graphics applications.
 
 * 🔭 **Currently working on**: Developer at FrostVerse
 * 🌱 **Learning**: Advanced quantum cryptography, browser engines, graphics rendering pipelines
