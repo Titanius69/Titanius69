@@ -19,7 +19,7 @@ Also, I have zero clue when it comes to HTML and CSS, so don't ask.
 
 **Discord Servers:**
 - [Luminex Studios](https://discord.gg/jRwjp8mnaS)
-- [SolarNetwork](https://discord.gg/YuKwpGxWqD)
+- [SolarNetwork](https://discord.gg/CUXAMeGfB)
 
 <div align="center">
   <!-- Profile views -->
